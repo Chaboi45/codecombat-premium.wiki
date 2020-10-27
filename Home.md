@@ -11,7 +11,7 @@ No. All purchases made with the gems will not be saved to the live instance, and
 #### How can I make a local copy of this?
 You can run `git clone https://github.com/Chaboi45/codecombat-premium` and change it locally.
 #### Can I "fork/duplicate" this in GitHub? 
-Yes, you may. Please check GitHub's [official documentation](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/duplicating-a-repository) on how to do this.
+Yes, you may. Please check GitHub's [official documentation](https://docs.github.com/en/free-pro-team@latest/github/creating-cloning-and-archiving-repositories/duplicating-a-repository) on how to **clone** the repository. To fork the repository, please click the <kbd>Fork</kbd> button at the top right. It's recommended you watch this repo for changes.
 #### What perks do I receive?
 Please check the [benefits list](https://github.com/Chaboi45/codecombat-premium/#benefits). Additionally, here's a quick list of what the basic perks are:
 * Level 66
